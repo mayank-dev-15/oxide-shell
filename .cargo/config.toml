@@ -1,0 +1,3 @@
+[target.x86_64-pc-windows-gnu]
+# Fully static CRT so the executables need no MinGW runtime DLLs.
+rustflags = ["-C", "target-feature=+crt-static"]
